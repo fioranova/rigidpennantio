@@ -29,18 +29,36 @@ void digit_sum() {
     (void)total;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int still_meadow();
-extern "C" void prime_canyon();
-extern "C" void mellow_beacon();
-extern "C" void golden_ripple();
+extern "C" void serene_canyon();
+extern "C" void clever_marble();
+extern "C" void hidden_vale();
 
 int main() {
     absolute_diff();
     product_range();
     square_value();
     digit_sum();
-    prime_canyon();
-    mellow_beacon();
-    golden_ripple();
+    is_palindrome();
+    sum_pair();
+    serene_canyon();
+    clever_marble();
+    hidden_vale();
     return still_meadow();
 }
